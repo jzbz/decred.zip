@@ -27,6 +27,8 @@
 decred.org | Decred is an autonomous digital currency with a hybrid PoW/PoS consensus system where stakeholders make the rules. The project's official home.
 decred.wtf | A newcomer-friendly explainer — "WTF is Decred?" — covering what Decred is, its key features, and where to go next.
 docs.decred.org | Official Decred documentation — guides for wallets, staking, mining, governance, and the protocol itself.
+docs.dcr.pw | Decred documentation for users and developers — wallets, staking, privacy, governance, DCRDEX, Lightning, and running your own node.
+docs.dcr.pw/whitepaper | https://docs.dcr.pw/whitepaper/ | The Decred technical whitepaper — a complete specification of the protocol as deployed: scripts, transactions, the stake system, difficulty, issuance, the treasury, rule-change voting, and the P2P network.
 getdecred.now | A directory of exchanges, instant swaps, and fiat gateways for buying, trading, and swapping DCR.
 dcr.pw | Spin up your own Decred full node with a single install command or a Docker Compose setup.
 
