@@ -8,13 +8,14 @@ explorers, tools, and governance.
 ## How it works
 
 The list of resources lives in one human-editable file,
-[`resources.txt`](resources.txt). A tiny build script reads it and writes a
-static `index.html`. There is **no framework and no dependencies** — just
+[`resources.txt`](resources.txt). A tiny build script reads it together with
+[`styles.css`](styles.css) and writes a self-contained static `index.html`.
+There is **no framework, no third-party requests, and no dependencies** — just
 Python 3 to run the generator, and any static file host to serve the result.
 
 ```
-resources.txt   ──build.py──▶   index.html
-  (you edit)                      (generated)
+resources.txt + styles.css   ──build.py──▶   index.html
+        (you edit)                           (generated)
 ```
 
 ## Add or edit a resource
@@ -40,7 +41,14 @@ resources.txt   ──build.py──▶   index.html
    python3 build.py
    ```
 
-3. Commit `resources.txt` **and** the regenerated `index.html`.
+   Useful checks:
+
+   ```bash
+   python3 build.py --check        # verify index.html is up to date
+   python3 build.py --check-links  # verify every listed URL responds
+   ```
+
+3. Commit `resources.txt` (or `styles.css`) **and** the regenerated `index.html`.
 
 ## Preview locally
 
@@ -51,19 +59,23 @@ python3 -m http.server 8765
 
 ## Files
 
-| File            | Purpose                                            |
-| --------------- | -------------------------------------------------- |
-| `resources.txt` | Source of truth — the editable resource list.      |
-| `build.py`      | Generates `index.html` from `resources.txt`.       |
-| `index.html`    | Generated output. Do not edit by hand.             |
-| `styles.css`    | Hand-written CSS (dark theme, blue→teal accent).   |
-| `dcr.svg`       | Decred logo, used as the SVG favicon and header.   |
-| `favicon.ico`   | Fallback favicon.                                  |
-| `og.svg`        | Source for the social-share card.                  |
-| `og.png`        | Generated 1200×630 preview image (`og:image`).     |
+| File                    | Purpose                                                  |
+| ----------------------- | -------------------------------------------------------- |
+| `resources.txt`         | Source of truth — the editable resource list.            |
+| `styles.css`            | Hand-written CSS (dark theme, blue→teal accent, inlined).|
+| `build.py`              | Generates `index.html` from `resources.txt` & `styles.css`. |
+| `index.html`            | Generated output. Do not edit by hand.                   |
+| `dcr.svg`               | Decred logo, used as the SVG favicon and header.         |
+| `favicon.ico`           | Fallback multi-size favicon.                             |
+| `apple-touch-icon.png`  | 180×180 iOS home-screen icon.                            |
+| `fonts/`                | Self-hosted Inter variable font (Latin WOFF2, SIL OFL).  |
+| `og.svg`                | Source for the social-share card.                        |
+| `og.png`                | Generated 1200×630 preview image (`og:image`).           |
+| `robots.txt`            | Crawler allow rule.                                      |
 
-The site includes a client-side filter box, but the page works fully without
-JavaScript — every resource is in the static HTML.
+The site includes a client-side filter box (with `/` to focus, `Esc` to clear,
+multi-word and section matching, and `?q=` URL sync), and hides the filter box
+automatically when JavaScript is disabled so the page degrades cleanly.
 
 ## Social preview (Open Graph)
 
@@ -75,5 +87,5 @@ rsvg-convert -w 1200 -h 630 og.svg -o og.png
 ```
 
 After deploying a new image, social platforms cache aggressively — re-scrape via
-[Facebook's debugger](https://developers.facebook.com/tools/debug/) or
-[X's validator](https://cards-dev.twitter.com/validator) to refresh.
+[Facebook's Sharing Debugger](https://developers.facebook.com/tools/debug/) or
+[LinkedIn's Post Inspector](https://www.linkedin.com/post-inspector/) to refresh.
