@@ -46,6 +46,7 @@ pulse.decredcommunity.org | Decred Pulse — your full Decred node, wallet, and 
 data.dcr.pw | A pure-Rust Decred block explorer, analytics dashboard, and P2P network map covering blocks, mempool, staking, the treasury, and on-chain governance.
 dcrdata.org | Decred's original block explorer and on-chain data API — browse blocks, transactions, tickets, and the treasury.
 bisonexplorer.com | Bison Explorer — an original multi-blockchain explorer, built in Go, covering Decred and other chains.
+data.decredcommunity.org | A community-run pure-Rust Decred block explorer and P2P network map (dcrdata-rs) covering blocks, mempool, staking, privacy, the treasury, and governance.
 decred.supply | A network dashboard tracking Decred's coin supply, staking, and other on-chain metrics.
 map.dcr.pw | Decred Mapper continually crawls the network and maps every reachable public node by location and host.
 is.decred.online | A status overview showing whether Decred's network services and infrastructure are up and running.
