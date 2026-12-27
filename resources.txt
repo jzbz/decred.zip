@@ -58,6 +58,12 @@ proposals.decred.org | Politeia, Decred's proposal system, where stakeholders pr
 voting.decred.org | A live overview of Decred's on-chain consensus rule-change voting and upgrade activation.
 
 
+## Community & News
+
+decredcommunity.org | A community-run Decred links hub covering wallets, explorers, governance, exchanges, instant swaps, and community channels, with hourly link checks and live network stats.
+decredcommunity.org/journal | https://decredcommunity.org/journal | Decred Journal — a monthly digest covering Decred development, governance, and network activity since April 2018.
+
+
 ## Tools
 
 timestamply.org | Anchor a file's hash to the Decred blockchain to create tamper-proof evidence that it existed at a point in time.
