@@ -48,6 +48,7 @@ dcrdata.org | Decred's original block explorer and on-chain data API — browse 
 bisonexplorer.com | Bison Explorer — an original multi-blockchain explorer, built in Go, covering Decred and other chains.
 data.decredcommunity.org | A community-run pure-Rust Decred block explorer and P2P network map (dcrdata-rs) covering blocks, mempool, staking, privacy, the treasury, and governance.
 decred.supply | A network dashboard tracking Decred's coin supply, staking, and other on-chain metrics.
+clock.decred.supply | Decred Clock — watch Decred tickets vote in real time as each new block arrives, follow a ticket, or replay historical blocks on the chain.
 map.dcr.pw | Decred Mapper continually crawls the network and maps every reachable public node by location and host.
 is.decred.online | A status overview showing whether Decred's network services and infrastructure are up and running.
 
